@@ -1,0 +1,10 @@
+*2261028*
+*LeveyJenningsData*copy*SL*
+!data/synthetic_*
+.Rhistory
+.RData
+.Rproj.user
+_freeze/
+/.quarto/
+
+**/*.quarto_ipynb
